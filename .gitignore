@@ -1,0 +1,10 @@
+data/voices/
+*.mp3
+*.m4a
+*.ogg
+*.oga
+*.wav
+*.webm
+*.mp4
+*.audio
+*.zip
